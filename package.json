@@ -1,0 +1,20 @@
+{
+  "name": "contentful-transfer-tool",
+  "version": "2.0.0",
+  "description": "Script para sincronizar campos del tipo nolSignosDelHoroscopo entre ambientes del mismo espacio o entre diferentes espacios en Contentful",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "sync-environments": "node index.js --mode=same-space",
+    "sync-spaces": "node index.js --mode=cross-space",
+    "sync-environments-publish": "node index.js --mode=same-space --publish",
+    "sync-spaces-publish": "node index.js --mode=cross-space --publish"
+  },
+  "dependencies": {
+    "contentful-management": "^11.28.1"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT"
+}
